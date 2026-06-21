@@ -1,16 +1,16 @@
-## Hi there 👋
+## lava
 
-<!--
-**lava-404/lava-404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+19-year-old developer (soon to be unc)
 
-Here are some ideas to get you started:
+interested in rust, web3 systems, and understanding why distributed systems behave the way they do.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+currently exploring the crypto space and pretending i know what's going on.
+
+fuel source: diet coke.
+
+most of my projects consist of:
+1. writing code
+2. reading documentation
+3. discovering that step 2 should have happened before step 1
+
+trying to build useful things and lose fewer battles against the borrow checker.
