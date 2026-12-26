@@ -2,9 +2,7 @@
 
 ---
 
-## HELA — a little coastal city, a lot of chaos
 
-A tiny GTA-inspired browser game. Walk around the city, get behind the wheel, meet questionable NPCs, take on missions, and see where the afternoon goes.
 
 <p align="center">
   <a href="https://hela-nu.vercel.app">
@@ -15,6 +13,4 @@ A tiny GTA-inspired browser game. Walk around the city, get behind the wheel, me
   </a>
 </p>
 
-**What can you do?** Explore the city, drive around, talk to NPCs, complete missions, visit shops, and cause a little trouble.
 
-<sub>Built with TypeScript, React, Next.js, and Babylon.js.</sub>
