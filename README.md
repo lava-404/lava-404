@@ -1,9 +1,5 @@
 ## lava
 
----
-
-
-
 <p align="center">
   <a href="https://hela-nu.vercel.app">
     <img src="https://img.shields.io/badge/▶_ENTER_THE_CITY-01D6CE?style=for-the-badge&labelColor=111827" alt="Play HELA" />
